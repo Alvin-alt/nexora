@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.header-section {
+  height: 50vh;
+  background: url("../images/photo2.jpg");
+  width: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+header {
+  height: 10vh;
+  background-color: rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  color: #fff;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+}
+
+.header-section .header-content {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  text-align: left;
+}
